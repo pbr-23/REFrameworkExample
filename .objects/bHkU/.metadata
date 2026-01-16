@@ -1,0 +1,11 @@
+﻿{
+  "Name": "Amazon",
+  "Type": "App",
+  "Id": "bHkUkd4XmEqnoFcS_OXYCQ",
+  "Reference": "GYWNJ8dngEexWwAp6aAxKQ/bHkUkd4XmEqnoFcS_OXYCQ",
+  "Created": "2024-10-28T10:47:49.0672093Z",
+  "Updated": "2024-10-28T10:47:49.0672093Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Edge: Online Shopping site in India: Shop Onl",
+  "Type": "Screen",
+  "Id": "Q1yt7aR3EUi--UkGm2WW7Q",
+  "Reference": "GYWNJ8dngEexWwAp6aAxKQ/Q1yt7aR3EUi--UkGm2WW7Q",
+  "ParentRef": "GYWNJ8dngEexWwAp6aAxKQ/wvAcifuSk0Guiw__rjkjig",
+  "Created": "2024-10-28T10:47:49.1281687Z",
+  "Updated": "2024-10-28T10:47:49.1281687Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
